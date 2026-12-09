@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 构建产物
+firmware/build/
+firmware/Debug/
+firmware/Release/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# 临时文件
+*.tmp
+*.log
+~$*
